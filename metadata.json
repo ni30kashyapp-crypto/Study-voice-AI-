@@ -1,0 +1,7 @@
+{
+  "name": "Copy of StudyVoice AI",
+  "description": "An AI-powered educational platform that allows students to upload their books and have real-time voice conversations with an expert AI tutor about the content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
